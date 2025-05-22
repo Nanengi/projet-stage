@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="fr">
+<meta https-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta https-equiv="Pragma" content="no-cache">
+<meta https-equiv="Expires" content="0">	
+<head>
+	
+	<title>Annuaire téléphonique COS CMPR</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Amine FARASSI">
+    <meta name="description" content="La plateforme intranet du COS CMPR de Bobigny">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="image/banniere-cos.png">
+    <script defer src="php/documentA/annuaire.json"></script>
+	<link rel="stylesheet" href="./annuaire-api/import.html">
+	
+	<script  defer src="js/annuaire.js"></script>
+	<!-- Add your existing HTML structure here -->
+
+<!-- Include jQuery library before your script -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/script.js"></script>
+   <script defer src="https://developers.google.com/custom-search/v1"></script>
+
+<style>
+		
+
+/* --- --- --- Initialisation --- --- --- */
+*, *::before, *::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100vw;
+  height: 100vh;
+  min-width: 320px;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+main {
+  min-width: 550px;
+  min-height: 500px;
+}
+
+body {
+  width: calc(100% - 60px);
+  height: calc(100% - 60px);
+  margin: 60px 0px 0px 60px;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  color: #477495;
+}
+
+/* --- Constante ---*/
+
+#scroll {
+  overflow: auto;
+}
+
+.titre {
+  color: #bb3f4b;
+}
+
+.menu-home {
+  color: black;
+}
+
+.urgent {
+  color: green;
+}
+
+.rouge {
+  margin-left: 70px;
+  margin-top: 5px;
+  color: red;
+}
+
+.main {
+  font-size: 120%;
+  color: red;
+}
+
+.hide {
+  display: none;
+}
+
+.admin_bouton {
+  margin: 10px 45px 20px;
+}
+
+.abso1 {
+  position: absolute;
+  left: 30px;
+  top: 60px;
+}
+
+.abso2 {
+  position: absolute;
+  left: 30px;
+  top: 120px;
+}
+
+.abso3 {
+  position: absolute;
+  left: 30px;
+  top: 180px;
+}
+
+#marge {
+  margin-left: 230px;
+}
+
+.bouton {
+  display: inline-block;
+  /*margin: 0px 0px 10px 375px;*/
+  padding: 15px 32px;
+  color: white;
+  background-color: #477495;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.deco {
+  position: absolute;
+  display: block;
+  bottom: 2%;
+  right: 2%;
+  padding: 15px 32px;
+  color: white;
+  background-color: #477495;
+  border: none;
+  border-radius: 5px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* --- --- --- --- --- --- Header --- --- --- --- --- --- */
+
+.header {
+  margin: 0px;
+  padding: 0px;
+  outline: 0px;
+}
+
+/* --- Bandeau --- */
+
+header {
+  z-index: 7777;
+  display: flex;
+  justify-content: space-between;
+  width: calc(100% - 60px);
+  height: 60px;
+  min-width: 800px;
+  margin: 0px;
+  padding: 0px;
+  position: absolute;
+  top: 0px;
+  left: 60px;
+  background-color: white;
+  outline: 2px solid black;
+}
+
+#header-admin {
+  width: 100%;
+  left: 0px;
+}
+
+header img {
+  height: 50px;
+  margin: 5px 10px;
+  position: relative;
+}
+
+header .bandeau {
+  display: table;
+  margin: auto;
+  font-size: 1.4em;
+  text-align: center;
+}
+
+header .bandeau div {
+  font-size: 0.6em;
+}
+
+header .profil {
+  display: inline-flex;
+  justify-content: space-around;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 250px;
+  height: 60px;
+  margin: 0px 10px;
+}
+
+header .profil .profil-text {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  padding-left: 10px;
+  align-self: center;
+  border-left: 2px solid black;
+}
+
+/* --- Suivi de campagne --- */
+
+header .profil .profil-text span a {
+  text-decoration: none; 
+  color: red;
+}
+
+header .profil .profil-text span a strong{
+  color: blue;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+
+/* --- Menu --- */
+
+menu {
+  z-index: 8888;
+  width: 60px;
+  height: 100%;
+  min-height: 500px;
+  margin: 0px;
+  padding: 0px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background-color: #477495;
+  overflow: hidden;
+  -webkit-transition: width .1s linear;
+  transition: width .1s linear;
+}
+
+menu:hover {
+  width: 250px;
+  overflow: hidden;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+menu ul {
+  margin: 0px;
+  padding: 0px;
+}
+
+menu ul hr {
+  border-color: black;
+}
+
+menu ul li {
+  display: block;
+  width: 250px;
+  position: relative;
+}
+
+menu ul li #home {
+  border: 1px 0px 0px 0px;
+  margin: 10px 0px;
+}
+
+menu ul li a {
+  display: table;
+  position: relative;
+  color: lightgray;
+  border-collapse: collapse;
+  border-spacing: 0px;
+  text-decoration: none;
+}
+
+menu ul li a:hover {
+  color: #bb3f4b;
+  background-color: lightgray;
+  text-decoration: none;
+}
+
+/* --- Menu deroulant --- */
+menu ul li ul {
+  display: none;
+  margin: 0px 5px 5px 30px;
+}
+
+menu ul li ul li .menu-text {
+  width: 220px;
+  height: 30px;
+  padding: 0px 0px 0px 10px;
+}
+
+menu ul li:hover ul {
+  display: block;
+}
+
+/* --- Admin  --- */
+menu ul .menu-admin {
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+}
+
+menu ul .menu-admin a:hover {
+  color: black;
+}
+
+/* --- Icon-Text Sidebar Menu --- */
+.fas {
+  display: table-cell;
+  width: 60px;
+  height: 40px;
+  padding: 5px 0px;
+  position: relative;
+  text-align: center;
+  font-size: 25px;
+}
+
+.menu-text {
+  display: table-cell;
+  width: 190px;
+  position: relative;
+  vertical-align: middle;
+}
+
+/* --- --- --- --- --- --- Main --- --- --- --- --- --- */
+main {
+  width: 100%;
+  height: 100%;
+}
+
+/* --- --- --- --- --- --- Index --- --- --- --- --- --- */
+main .index {
+  display: inline-flex;
+  width: 100%;
+  height: 100%;
+}
+
+main .index .sous-index {
+  display: flex;
+  flex-flow: row wrap;
+  margin: 0px;
+  width: 66%;
+}
+
+/* --- flexbox --- */
+main .index .sous-index > div {
+  background-color: white;
+}
+
+
+main .index .sous-index-2 {
+  width: 100%;
+  background-color: #477495;
+  border-left: 2px solid black;
+  /*overflow-y: auto;*/
+}
+
+/* --- News/Problemes ---*/
+main .index .sous-index div div span {
+  display: block;
+  padding: 20px 15px 0px 15px;
+  /*text-transform: capitalize;*/
+  font-weight: bold;
+  font-size: 20px;
+}
+
+main .index .sous-index div div span i {
+  text-transform: capitalize;
+  font-size: 16px;
+  padding: 0px 0px 0px 30px;
+}
+
+main .index .sous-index div div article {
+  width: 90%;
+  margin: 0px 5%;
+  text-indent: 20px;
+  text-align: justify;
+}
+
+.titre strong {
+  font-size: 30px;
+  vertical-align: sub;
+}
+
+/* --- Nouveaux Arrivant/Deperts --- */
+main .index .sous-index div div time {
+  display: block;
+  padding: 10px 30px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+main .index .sous-index div .nouveauxAD ul {
+  margin: 5px 0px;
+  font-size: 14px;
+}
+
+/* --- Annuaire --- */
+
+.search-bar {
+  margin-top: 10px;
+  background: #fff;
+  padding: 5px;
+  width: 90%;
+  border-radius: 10em;
+}
+
+.contacts-info-table {
+  width: calc(100% - 20px);
+  border-collapse: collapse;
+  border: 1px solid black;
+  background-color: white;
+  margin: 15px 10px;
+}
+
+.sous-index-2 thead {
+  border-bottom: 2px solid black;
+}
+
+.sous-index-2 th {
+  padding: 20px 0;
+  font-size: 18px;
+}
+
+.sous-index-2 tr {
+  text-align: center;
+}
+
+.appartenance {
+  border-bottom: 1px solid black;
+  background-color: #477495;
+  color: white;
+}
+
+.role {
+  background-color: #b9bc24;
+  color: black;
+}
+
+/* --- --- --- --- --- --- Admin --- --- --- --- --- ---*/
+/* --- Login Admin --- */
+.main-login {
+  background-color: lightgray;
+}
+
+.main-login .login {
+  width: 400px;
+  height: 350px;
+  position: fixed;
+  top: calc(50% + 30px);
+  left: calc(50% + 30px);
+  border: 1px solid black;
+  border-radius: 50px;
+  background-color: #477495;
+  transform: translate(-50%, -50%);
+}
+
+.main-login .login .login-header {
+  text-align: center;
+  margin: 20px 0px 40px 0px;
+  color: #bb3f4b;
+  text-shadow: 2px 0 0 white, -2px 0 0 white, 0 2px 0 white, 0 -2px 0 white, 1px 1px white, 1px -1px 0 white, -1px 1px 0 white, -1px -1px 0 white;
+}
+
+.main-login .login .login-container input {
+  display: block;
+  width: 80%;
+  margin: 20px 10%;
+  border: 1px outset black;
+  padding: 15px;
+}
+
+.main-login .login .login-container [type="text"]:focus,
+.main-login .login .login-container [type="password"]:focus {
+  border: none;
+  outline: 3px solid #bb3f4b;
+}
+
+.main-login .login .login-container [type="submit"] {
+  width: 50%;
+  margin: 50px 25% 20px;
+  border-radius: 20px;
+}
+
+/* --- formulaire Admin --- */
+
+.admin_formulaire .formulaire_out {
+  position: relative;
+  width: 850px;
+  margin: 10px;
+  border: 3px solid #477495;
+  border-radius: 20px;
+}
+
+.admin_formulaire .formulaire_out h1 {
+  margin: 10px 10px;
+}
+
+.admin_formulaire .formulaire_out h3 {
+  margin-left: 20px;
+  margin-top: 5px;
+}
+
+.admin_formulaire .formulaire_out form .formulaire_in {
+  width: 500px;
+  margin: 10px;
+  padding: 10px;
+  background-color: lightgray;
+  border: 3px solid #477495;
+  border-radius: 20px;
+}
+
+.admin_formulaire .formulaire_out form .formulaire_in label {
+  display: table-row;
+  padding: 5px;
+  width: 150px;
+}
+
+/* --- Mdp oublié Applidis --- */
+
+.main_formulaire h1 {
+  margin: 80px 40px 0px;
+}
+
+.main_formulaire h3 {
+  margin-left: 60px;
+  margin-top: 5px;
+}
+
+.main_formulaire form .formulaire {
+  width: 500px;
+  margin: 10px;
+  padding: 10px;
+  background-color: lightgray;
+  border: 3px solid #477495;
+  border-radius: 20px;
+}
+
+.main_formulaire form .formulaire label {
+  display: inline-block;
+  padding: 5px;
+  width: 200px;
+}
+
+/* --- Index Admin --- */
+
+.index_admin {
+  width: calc(100% + 60px);
+  margin: 0px 0px 0px -60px;
+  background-color: lightgray;
+}
+
+.index_admin .choix_page {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: calc(80% - 100px);
+  margin: auto;
+  height: 50%;
+}
+
+.index_admin a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 170px;
+  height: 170px;
+  background-color: white;
+  color: #477495;
+  border: solid 3px #bb3f4b;
+  border-radius: 10px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all .1s ease-in-out; 
+}
+
+.index_admin a .choix {
+  font-size: 1.3em;
+  font-weight: 600; 
+}
+
+.index_admin a:hover, .index_admin a:active {
+  width: 180px;
+  height: 180px;
+  background-color: white; 
+}
+
+/* --- Documents --- */
+.formulaire_out ul li {
+  margin-bottom: 5px;
+}
+.formulaire_out ul li a {
+  text-decoration: none;
+  color: #477495;
+  font-size: 1.2em;
+}
+
+	</style>
+	
+
+	<!--js de l'annuaire-->
+	
+<!-- css de toute la page-->
+	
+</head>
+<body><!-- Lecture du dossier "Suivi de Campagne" contenant les documents -->
+
+<!-- -- -- header -- -- -->
+<div class="header">
+
+	<!-- Bandeau CMPR -->
+	<header>
+		<img src="./image/banniere-cos.png">
+		<div class="bandeau">
+			<strong class="titre">Annuaire téléphonique</strong>
+			<div>CMPR DE BOBIGNY</div>
+		</div>
+		
+	</header>
+
+	<!-- Menu Coulissant -->
+	<menu>
+		<ul>
+			
+			 <!-- Index -->
+			<li>
+				<a id="home" href="index.html">
+					<i class="fas fa-home menu-home"></i>
+					<span class="menu-text">ACCUEIL</span></a></li>
+			<hr>
+			<!-- Menu Deroulant -->
+			<!-- AppliDis -->
+			<li>
+				<a href="#">
+					<i class="fas fa-font"></i>
+					<span class="menu-text">APPLIDIS</span></a>
+				<ul>
+					<li><a href="https://applidis.fondationcos.org/AppliDisPool3/cloud/" target="_blank" class="menu-text">• AppliDis - lien web</a></li>
+					<li><a href="https://applidis.fondationcos.org/AppliDisPool1/cloud/?ChangePassword" target="_blank" class="menu-text">• Modifier le mot de passe Applidis / Outlook</a></li>
+				</ul>
+			</li>
+			<!-- BlueMedi -->
+			<li>
+				<a class="menu-deroulant" href="https://app.bluekango.com/cos-reeducation-00483/app/intranet/home/index" target="_blank">
+					<i class="fas fa-bold"></i>
+					<span class="menu-text">BLUE MEDI</span></a>
+				<!--ul>
+					<li><a href="#" target="_blank" class="menu-text">• Fiche de déclaration d'erreurs medicamenteuses (FDEM)</a></li>
+					<li><a href="#" target="_blank" class="menu-text">• Fiche d'evenement indésirable (FEI)</a></li>
+					<li><a href="#" target="_blank" class="menu-text">• Demande d'intervention Osiris (DIO)</a></li>
+					<li><a href="#" target="_blank" class="menu-text">• Fiche d'intervention informatique (FII)</a></li>
+					<li><a href="#" target="_blank" class="menu-text">• Fiche d'intervention maintenance (FIM)</a></li>
+				</ul-->
+			</li>
+			<!-- Documents Modifiables -->
+			<li>
+				<a class="menu-deroulant" href="#">
+					<i class="fas fa-file-alt"></i>
+					<span class="menu-text">FORMULAIRES</span></a>
+				<ul>
+					<li><a href="/php/documentMV/noteDeFrais.php" class="menu-text">• Note de frais</a></li>
+					<li><a href="/php/documentMV/ordreMission.php" class="menu-text">• Ordre de Mission</a></li>
+					<li><a href="/php/documentMV/absence.php" class="menu-text">• Demande d'absence</a></li>
+					<li><a href="/php/documentMV/radiation.php" class="menu-text">• Formulaire de radiation</a></li>
+					<li><a href="/php/documentMV/sortieT.php" class="menu-text">• Permission sortie thérapeutique</a></li>
+					<li><a href="/php/documentMV/sortieNonT.php" class="menu-text">• Permission de sortie<br>non thérapeutique</a></li>		
+				</ul>
+			</li>
+			<!-- Documents Visionnables -->
+			<li>
+				<a class="menu-deroulant" href="#">
+					<i class="fas fa-bookmark"></i>
+					<span class="menu-text">DOCUMENTS IMPORTANTS<br/>& ACTUS</span></a>
+				<ul>
+					<li><a href="/php/documentMV/astreintes.php" class="menu-text">• Astreintes</a></li>
+					<li><a href="/php/documentMV/cosNews.php" class="menu-text">• COS News</a></li>
+					<li><a href="/php/documentMV/menuCantine.php" class="menu-text">• Menu Cantine</a></li>
+				</ul>
+			</li>
+			<!-- Liens Externes -->
+			<li>
+				<a class="menu-deroulant" href="#">
+					<i class="fas fa-angle-double-right"></i>
+					<span class="menu-text">LIENS EXTERNES</span></a>
+				<ul>
+					<li><a href="#" class="menu-text">• IMPF</a></li>
+					<li><a href="http://oscar" target="_blank" class="menu-text">• Oscar</a></li>
+				</ul>
+			</li>
+			<!-- Menu Simple -->
+			<!-- Documents -->
+			<li>
+				<a href="/php/documentT.php">
+					<i class="fas fa-file"></i>
+					<span class="menu-text">DOCUMENTATION GÉNÉRALE</span></a></li>
+			<!-- Numeros Externes -->
+			<li>
+				<a href="/php/numero.php">
+					<i class="fas fa-phone"></i>
+					<span class="menu-text">NUMEROS EXTERNES</span></a></li>
+			<!-- Site du COS -->
+			<li>
+				<a href="https://fondationcos.org/centre-de-medecine-physique-et-de-readaptation-cmpr-cos" target="_blank">
+					<i class="fas fa-info-circle"></i>
+					<span class="menu-text">SITE WEB DU COS - CMPR</span></a></li>
+			<!-- Admin -->
+			<li class="menu-admin">
+				<a href="./admin.php">
+					<i class="fas fa-user-cog"></i>
+					<span class="menu-text">ADMIN</span></a></li>
+		</ul>
+	</menu>
+</div>
+<main>
+	<div class="index">
+		<!--retrait de la div sous index (qui contient les 3 div)-->
+		<div class="sous-index-2" id ="scroll">
+			<div class="container">
+				<div align="center">
+					<input autocomplete="off" class="search-bar" type="text" name="search" id="search" placeholder="Recherche..." class="form-control" />
+				</div>
+				<ul id="result" style="color: white";></ul>
+			</div>
+			<table class="contacts-info-table">
+			<!-- Annuaire des référents par étages -->
+				<thead class="et_all">	
+					<th colspan="4" class="titre">ANNUAIRE DES RÉFÉRENTS PAR ETAGE</th>
+				</thead>
+				<tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;1er Etage</td>
+						<td align="right">
+							<i class="fas fa-angle-double-down "></i>
+						</td>
+					</tr>
+					<tbody class="mask et_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">1er Nautique - Chambre 101 à 134</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2642</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">1er Peupliers - Chambre 136 à 165</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2674</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétariat Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;HEFAD Nadia</td>
+							<td align="center" colspan="1">2658</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 101 à 123</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;HADDAD Hasnnae</td>
+							<td align="center" colspan="1">2629</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 124 à 144</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;CHEKKAL Leïla</td>
+							<td align="center" colspan="1">3896</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 145 à 166</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;INDRECAN Camelia</td>
+							<td align="center" colspan="1">3905</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre infirmier</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DA SILVA MOREIRA Ana</td>
+							<td align="center" colspan="1">2667</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre rééducateur</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZANNI Ismède</td>
+							<td align="center" colspan="1">2681</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;2eme Etage</td>
+						<td align="right">
+							<i class="fas fa-angle-double-down "></i>
+						</td>
+					</tr>
+					<tbody class="mask et_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">2eme Nautique - Chambre 201 à 234</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2643</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">2eme Peupliers - Chambre 236 à 265</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2675</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétariat Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BELEZA Sarah</td>
+							<td align="center" colspan="1">2678</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 201 à 223</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUCHRARA Souad</td>
+							<td align="center" colspan="1">2625</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 224 à 244</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DEBEAUNE Ghislaine</td>
+							<td align="center" colspan="1">3946</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 245 à 266</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;FLEXOR Gabriella</td>
+							<td align="center" colspan="1">2627</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre infirmier</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LAGARRIGUE Alexandra</td>
+							<td align="center" colspan="1">2666</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre rééducateur</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZANNI Ismède</td>
+							<td align="center" colspan="1">2681</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;3eme Etage</td>
+						<td align="right">
+							<i class="fas fa-angle-double-down "></i>
+						</td>
+					</tr>
+					<tbody class="mask et_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">3eme Nautique - Chambre 301 à 238</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2644</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétariat Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;JEAN-LOUIS Alexandra</td>
+							<td align="center" colspan="1">2799</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 301 à 317</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZERKINE Yacine</td>
+							<td align="center" colspan="1">2619</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin - Chambre 318 à 338</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;PENESCU Elena</td>
+							<td align="center" colspan="1">3900</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre infirmier</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;REMONDIN Florence</td>
+							<td align="center" colspan="1">2686</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre rééducateur</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZANNI Ismède</td>
+							<td align="center" colspan="1">2681</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin de garde</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">06 70 77 89 38</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;HDJ</td>
+						<td align="right">
+							<i class="fas fa-angle-double-down "></i>
+						</td>
+					</tr>
+					<tbody class="mask et_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUAZIZ Thouraya</td>
+							<td align="center" colspan="1">2677</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;SARAOUI Abdelhakim</td>
+							<td align="center" colspan="1">3897</td>
+						</tr>
+					</tbody>
+				</tbody>
+<!-- Annuaire Interne -->
+				<thead class="in_all" style="border-top: 2px solid black;">	
+					<th colspan="4" class="titre">ANNUAIRE INTERNE</th>
+				</thead>
+				<tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;DIRECTION</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Directrice de l'établissement</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;PEREZ Isabelle</td>
+							<td align="center" colspan="1">2624</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Directrice Adjointe</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DIABIRA Diarra</td>
+							<td align="center" colspan="1">2618</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Directrice des Soins</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LIST Béatrice</td>
+							<td align="center" colspan="1">2615</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Directrice de la Rééducation</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;EGAL Véronique</td>
+							<td align="center" colspan="1">3947</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Adjointe de Direction Pôle Logistique et Economique</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;COUTEREAU Véronique</td>
+							<td align="center" colspan="1">2616</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétaire de Direction</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MAURAS Isabelle</td>
+							<td align="center" colspan="1">2660</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable Ressources Humaines</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;KABACHE Amèle</td>
+							<td align="center" colspan="1">2663</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable Paie et Administration du Personnel</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;CHIKHAOUI Ikrame (en CDD)</td>
+							<td align="center" colspan="1">2668/3906</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistantes RH</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;KAYA Acelya</td>
+							<td align="center" colspan="1">2628</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;TEFFAINE Mélanie</td>
+							<td align="center" colspan="1">2661</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistante de planification</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MOUTSILA Winnie</td>
+							<td align="center" colspan="1">2793</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable Comptable</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BATHILY Ibrahim</td>
+							<td align="center" colspan="1">3906</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Comptable</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DA CRUZ SANTOS Anaisa</td>
+							<td align="center" colspan="1">2636</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Fax Direction</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2626</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable Service Informatique</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DINH-NHO Quoc-Viet</td>
+							<td align="center" colspan="1">2908</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Technicien informatique</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BEZAT Nabil</td>
+							<td align="center" colspan="1">3912</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Support informatique</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2608</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;SERVICE QUALITE</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Qualiticienne</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;SAFI Nabila</td>
+							<td align="center" colspan="1">2605</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable qualité</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BAUR Audrey</td>
+							<td align="center" colspan="1">2605</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;ACCUEIL</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Accueil</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ANELKA Sarah</td>
+							<td align="center" colspan="1">2600/2990</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ADECHINA Kafilatou</td>
+							<td align="center" colspan="1">2600/2990</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;ADMISSIONS FACTURATION RECOUVREMENT</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable des Admissions Frais de séjour</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MORISSETTE Stélie</td>
+							<td align="center" colspan="1">2689</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Gestionnaires Admission/Facturation/Recouvrement</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;SAINT MARC Sandrine</td>
+							<td align="center" colspan="1">2638</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DJURICIC Natacha</td>
+							<td align="center" colspan="1">2687</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;INDRANATHAN Piraveena</td>
+							<td align="center" colspan="1">2797</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Fax Facturation/Recouvrement</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2669</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;SERVICE MEDICAL</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin Chef d'Etablissement</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ALBERT Thierry</td>
+							<td align="center" colspan="1">3901</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecins chef de service</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUAZIZ Touraya</td>
+							<td align="center" colspan="1">2677</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUCHRARA Souad</td>
+							<td align="center" colspan="1">2625</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;CHEKKAL Leïla</td>
+							<td align="center" colspan="1">3896</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;FLEXOR Gabriella</td>
+							<td align="center" colspan="1">2627</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;HADDAD Hasnnae</td>
+							<td align="center" colspan="1">2629</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;INDRECAN Camelia</td>
+							<td align="center" colspan="1">3905</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LEPLEGE Alain</td>
+							<td align="center" colspan="1">3876</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;PENESCU Elena</td>
+							<td align="center" colspan="1">3900</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;SARAOUI Abdelhakim</td>
+							<td align="center" colspan="1">3897</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DEBEAUNE Ghislaine</td>
+							<td align="center" colspan="1">2635</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZERKINE Yacine</td>
+							<td align="center" colspan="1">2619</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">TIM</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;POUSSET Annie</td>
+							<td align="center" colspan="1">2659</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOURABHA Laârem</td>
+							<td align="center" colspan="1">3871</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Chargée des pré-admissions et secrétaire du Médecin Chef d'établissement</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;CORREIA Fatima</td>
+							<td align="center" colspan="1">2657</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétariat Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BELMAHI Hayette</td>
+							<td align="center" colspan="1">2658</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BELEZA Sarah</td>
+							<td align="center" colspan="1">2678</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;JEAN-LOUIS Alexandra</td>
+							<td align="center" colspan="1">2799</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DA SILVA MACEDO Andréa</td>
+							<td align="center" colspan="1">3913</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Fax Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2614</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;SERVICE MEDICAL - HDJ</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétariat Médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ADRIANO Ines</td>
+							<td align="center" colspan="1">2655</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DIABY Kadidiatou</td>
+							<td align="center" colspan="1">3915</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Aide - Soignante</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;FOUCHER Sabrina</td>
+							<td align="center" colspan="1">2665/2941</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Infirmière</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DEBARLEDUC Laurence</td>
+							<td align="center" colspan="1">2679</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;PHARMACIE</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Pharmacien gérant</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;NGUYEN Christiane</td>
+							<td align="center" colspan="1">2649</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Pharmacien</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;YAZJI Fadia</td>
+							<td align="center" colspan="1">2649</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Préparateurs Pharmacie</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MERZAGUI Linda</td>
+							<td align="center" colspan="1">2682/2982</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;PEREZ Stéphane</td>
+							<td align="center" colspan="1">2682/2982</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;SERVICE DE SOINS</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadres de Santé Service Soins</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DA SILVA MOREIRA Ana</td>
+							<td align="center" colspan="1">2667</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LAGARRIGUE Alexandra</td>
+							<td align="center" colspan="1">2666</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;REMONDIN Florence</td>
+							<td align="center" colspan="1">2686</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">1er étage (côté  Nautique)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2642</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">1er étage (côté Peupliers)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2674</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">2ème étage (côté  Nautique)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2643</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">2ème étage (côté Peupliers)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2675</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">3ème étage</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2644</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;SERVICE DE REEDUCATION</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre de Santé (Plateau technique et coordination 1er et 3ème secteurs peupliers)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZANNI Ismède</td>
+							<td align="center" colspan="1">2681</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre de Santé (Service HDJ)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MAES Mélanie</td>
+							<td align="center" colspan="1">2688</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre de Santé (HAD-R et coordination 2ème et 3ème secteurs nautiques</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DHOURY Marie-Bérengère</td>
+							<td align="center" colspan="1">2683</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cellule planification HDJ</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUROUROU Narges</td>
+							<td align="center" colspan="1">2684</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LEDENT Karine</td>
+							<td align="center" colspan="1">2664</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Bureau Kinésithérapeutes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2613</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Bureau SAKAL Ayed</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2654</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Grande salle Ergothérapeutes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2633</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Bureau Ergos</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2634</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">DECT Ergos</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">3877</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Salle de soins RDC</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2653</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Gymnase</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2641</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Bureau piscine</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2606</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Orthophonistes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BONIFAS Marine</td>
+							<td align="center" colspan="1">3910</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LOUSSOUARN Laure</td>
+							<td align="center" colspan="1">3910</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BONTE Sidonie</td>
+							<td align="center" colspan="1">2651</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOULME Amandine</td>
+							<td align="center" colspan="1">2621</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LEMARQUIER Guillemette</td>
+							<td align="center" colspan="1">3873</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;VIEL Joséphine</td>
+							<td align="center" colspan="1">2647</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;PÔLE MEDICO SOCIAL</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable du pôle social et du secrétariat médical</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MOREL Nathalie</td>
+							<td align="center" colspan="1">2685</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétaire Service Social</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MEUNIER Sandrine</td>
+							<td align="center" colspan="1">2795</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;Portable Service Social </td>
+							<td align="center" colspan="1">07 63 17 13 20</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistantes Sociales (1er étage)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2676</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistantes Sociales (2ème étage)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2607</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistantes Sociales (3ème étage + HDJ)</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2604</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">COMETE</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;COUSIN Patricia</td>
+							<td align="center" colspan="1">2611</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Animatrices Socio Culturel</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BEN ABDA Yousra</td>
+							<td align="center" colspan="1">2990</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;PSYCHOLOGUES</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Neuropsychologues</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;SAVIC Helena</td>
+							<td align="center" colspan="1">2645</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;NANDJEE Almeena</td>
+							<td align="center" colspan="1">3948</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;AUNTUNES Doris</td>
+							<td align="center" colspan="1">3950</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Psychologues</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BOUCHARENC Corinne</td>
+							<td align="center" colspan="1">3914</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;HOSPITALISATION A DOMICILE (HAD)</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Service HAD</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">3949</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ALBERT Thierry</td>
+							<td align="center" colspan="1">3901/3897</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cadre</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;EGAL Véronique</td>
+							<td align="center" colspan="1">3947</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Coordination</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DHOURY Marie-Bérengère</td>
+							<td align="center" colspan="1">2683</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Kinésithérapeutes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;PARIS Damien</td>
+							<td align="center" colspan="1">07 50 15 55 44</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;WITOWSKI Piotr</td>
+							<td align="center" colspan="1">07 50 15 55 44</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Ergothérapeutes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DARGENT Laurie</td>
+							<td align="center" colspan="1">07 50 15 55 39</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;GLADIN Margaux</td>
+							<td align="center" colspan="1">07 63 17 13 04</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">EAPA et Orthophoniste</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;CHAABANI </td>
+							<td align="center" colspan="1">07 50 15 55 38</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BONTE Sidonie</td>
+							<td align="center" colspan="1">07 50 15 55 38</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;EQUIPE MOBILE</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Médecin</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ZERKINE Yacine</td>
+							<td align="center" colspan="1">2619</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Coordinatrice - Ergothérapeutes</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LE MAUX Isabelle</td>
+							<td align="center" colspan="1">2680/07 71 43 10 86</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Assistante sociale</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BORDELO Anaelle</td>
+							<td align="center" colspan="1">3875</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Secrétaire médicale</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;MEUNIER Sandrine</td>
+							<td align="center" colspan="1">2795</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;PÔLE ECONOMIQUE ET LOGISTIQUE</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable de maintenance</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;BONVALET Alain</td>
+							<td align="center" colspan="1">2630</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Ouvrier de maintenance</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;DIABY Moussa</td>
+							<td align="center" colspan="1">3869</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Chef de Gérant de cuisine SOGERES</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LESAGE Olivier</td>
+							<td align="center" colspan="1">2617</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Cuisine</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2622</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Diététicienne SOGERES</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;ANTUNES Laura</td>
+							<td align="center" colspan="1">2612</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Responsable Hôtelière BIOMEGA</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;LEGEOIS Nadège</td>
+							<td align="center" colspan="1">3872</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Lingerie</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp;FARASSI Mina</td>
+							<td align="center" colspan="1">2620</td>
+						</tr>
+					</tbody>
+				</tbody>
+					<tr class="appartenance">
+						<td colspan="3" align="left">&emsp;ESPACES DIVERS</td>
+						<td align="right"><i class="fas fa-angle-double-down"></i></td>
+					</tr>
+					<tbody class="mask in_all hide">
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Salon de coiffure</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2656</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">Bibliothèque</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">2648</td>
+						</tr>
+						<tr class="table">
+							<td colspan="4" class="role" align="center">CSE</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">0148494272</td>
+						</tr>
+						<tr class="table">
+							<td align="left" colspan="3">&emsp; </td>
+							<td align="center" colspan="1">0962342327</td>
+						</tr>
+					</tbody>
+				</tbody>
+			</table>
+			
+		</div>
+	</div>
+</main>
+<div class="footer">
+</div>
+
+</body>
+</html>
