@@ -1,0 +1,177 @@
+[
+ {
+   "etage": "1er Etage",
+   "role": "1er Nautique - Chambre 101 à 134",
+   "nom": "",
+   "prenom": "",
+   "numero": "2642"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "1er Peupliers - Chambre 136 à 165",
+   "nom": "",
+   "prenom": "",
+   "numero": "2674"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Secrétariat Médical",
+   "nom": "HEFAD",
+   "prenom": "Nadia",
+   "numero": "2658"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Médecin - Chambre 101 à 123",
+   "nom": "HADDAD",
+   "prenom": "Hasnnae",
+   "numero": "2629"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Médecin - Chambre 124 à 144",
+   "nom": "CHEKKAL",
+   "prenom": "Leïla",
+   "numero": "3896"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Médecin - Chambre 145 à 166",
+   "nom": "INDRECAN",
+   "prenom": "Camelia",
+   "numero": "3905"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Cadre infirmier",
+   "nom": "DA SILVA MOREIRA",
+   "prenom": "Ana",
+   "numero": "2667"
+ },
+ {
+   "etage": "1er Etage",
+   "role": "Cadre rééducateur",
+   "nom": "ZANNI",
+   "prenom": "Ismède",
+   "numero": "2681"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "2eme Nautique - Chambre 201 à 234",
+   "nom": "",
+   "prenom": "",
+   "numero": "2643"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "2eme Peupliers - Chambre 236 à 265",
+   "nom": "",
+   "prenom": "",
+   "numero": "2675"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Secrétariat Médical",
+   "nom": "BELEZA",
+   "prenom": "Sarah",
+   "numero": "2678"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Médecin - Chambre 201 à 223",
+   "nom": "BOUCHRARA",
+   "prenom": "Souad",
+   "numero": "2625"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Médecin - Chambre 224 à 244",
+   "nom": "DEBEAUNE",
+   "prenom": "Ghislaine",
+   "numero": "3946"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Médecin - Chambre 245 à 266",
+   "nom": "FLEXOR",
+   "prenom": "Gabriella",
+   "numero": "2627"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Cadre infirmier",
+   "nom": "LAGARRIGUE",
+   "prenom": "Alexandra",
+   "numero": "2666"
+ },
+ {
+   "etage": "2eme Etage",
+   "role": "Cadre rééducateur",
+   "nom": "ZANNI",
+   "prenom": "Ismède",
+   "numero": "2681"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "3eme Nautique - Chambre 301 à 238",
+   "nom": "",
+   "prenom": "",
+   "numero": "2644"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Secrétariat Médical",
+   "nom": "JEAN-LOUIS",
+   "prenom": "Alexandra",
+   "numero": "2799"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Médecin - Chambre 301 à 317",
+   "nom": "ZERKINE",
+   "prenom": "Yacine",
+   "numero": "2619"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Médecin - Chambre 318 à 338",
+   "nom": "PENESCU",
+   "prenom": "Elena",
+   "numero": "3900"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Cadre infirmier",
+   "nom": "REMONDIN",
+   "prenom": "Florence",
+   "numero": "2686"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Cadre rééducateur",
+   "nom": "ZANNI",
+   "prenom": "Ismède",
+   "numero": "2681"
+ },
+ {
+   "etage": "3eme Etage",
+   "role": "Médecin de garde",
+   "nom": "",
+   "prenom": "",
+   "numero": "06 70 77 89 38"
+ },
+ {
+   "etage": "HDJ",
+   "role": "Médecin",
+   "nom": "BOUAZIZ",
+   "prenom": "Thouraya",
+   "numero": "2677"
+ },
+ {
+   "etage": "HDJ",
+   "role": "Médecin",
+   "nom": "SARAOUI",
+   "prenom": "Abdelhakim",
+   "numero": "3897"
+ }
+]

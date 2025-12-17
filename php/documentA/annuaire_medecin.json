@@ -1,0 +1,954 @@
+[
+   {
+   "appartenance": "informatiques",
+   "role": "keococnt",
+   "nom": "Banen",
+   "prenom": "gina",
+   "numero": "0767",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Directrice de l'établissement",
+   "nom": "PEREZ",
+   "prenom": "Isabelle",
+   "numero": "2624",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Directrice Adjointe",
+   "nom": "DIABIRA",
+   "prenom": "Diarra",
+   "numero": "2618",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Directrice des Soins",
+   "nom": "LIST",
+   "prenom": "Béatrice",
+   "numero": "2615",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Directrice de la Rééducation",
+   "nom": "EGAL",
+   "prenom": "Véronique",
+   "numero": "3947",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Adjointe de Direction Pôle Logistique et Economique",
+   "nom": "COUTEREAU",
+   "prenom": "Véronique",
+   "numero": "2616",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Secrétaire de Direction",
+   "nom": "MAURAS",
+   "prenom": "Isabelle",
+   "numero": "2660",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Responsable Ressources Humaines",
+   "nom": "KABACHE",
+   "prenom": "Amèle",
+   "numero": "2663",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Responsable Paie et Administration du Personnel",
+   "nom": "CHIKHAOUI",
+   "prenom": "Ikrame(en CDD)",
+   "numero": "2668/3906",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Assistantes RH",
+   "nom": "KAYA",
+   "prenom": "Acelya",
+   "numero": "2628",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Assistantes RH",
+   "nom": "TEFFAINE",
+   "prenom": "Mélanie",
+   "numero": "2661",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Assistante de planification",
+   "nom": "MOUTSILA",
+   "prenom": "Winnie",
+   "numero": "2793",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Responsable Comptable",
+   "nom": "BATHILY",
+   "prenom": "Ibrahim",
+   "numero": "3906",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Comptable",
+   "nom": "DA CRUZ SANTOS",
+   "prenom": "Anaisa",
+   "numero": "2636",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Fax Direction",
+   "nom": "",
+   "prenom": "",
+   "numero": "2626",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Responsable Service Informatique",
+   "nom": "DINH-NHO",
+   "prenom": "Quoc-Viet",
+   "numero": "2608",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Technicien informatique",
+   "nom": "BEZAT",
+   "prenom": "Nabil",
+   "numero": "3912",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "DIRECTION",
+   "role": "Support informatique",
+   "nom": "",
+   "prenom": "",
+   "numero": "2608",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE QUALITE",
+   "role": "Responsable qualité et gestion des risques",
+   "nom": "SAFI",
+   "prenom": " Nabilla",
+   "numero": "2605",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE QUALITE",
+   "role": "Qualiticienne",
+   "nom": "NGO NANGA",
+   "prenom": "Emilie",
+   "numero": "2605",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL",
+   "role": "Accueil",
+   "nom": "ANELKA",
+   "prenom": "Sarah",
+   "numero": "2600/2990",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL",
+   "role": "Accueil",
+   "nom": "ADECHINA",
+   "prenom": "Kafilatou",
+   "numero": "2600/2990",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL/ADMISSIONS",
+   "role": "Fax Facturation/Recouvrement",
+   "nom": "",
+   "prenom": "",
+   "numero": "2669",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL/ADMISSIONS/Admissions Facturation Recouvrement",
+   "role": "Responsable des Admissions Frais de séjour",
+   "nom": "MORISSETTE",
+   "prenom": "Stélie",
+   "numero": "2689",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL/ADMISSIONS/Admissions Facturation Recouvrement",
+   "role": "",
+   "nom": "SAINT MARC",
+   "prenom": "Sandrine",
+   "numero": "2638",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL/ADMISSIONS/Admissions Facturation Recouvrement",
+   "role": "",
+   "nom": "DJURICIC",
+   "prenom": "Natacha",
+   "numero": "2687",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ACCUEIL/ADMISSIONS/Admissions Facturation Recouvrement",
+   "role": "",
+   "nom": "INDRANATHAN",
+   "prenom": "Piraveena",
+   "numero": "2797",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecin Chef d'Etablissement",
+   "nom": "ALBERT",
+   "prenom": "Thierry",
+   "numero": "3901",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "BOUAZIZ",
+   "prenom": "Touraya",
+   "numero": "2677",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "BOUCHRARA",
+   "prenom": "Souad",
+   "numero": "2625",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "CHEKKAL",
+   "prenom": "Leïla",
+   "numero": "3896",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "FLEXOR",
+   "prenom": "Gabriella",
+   "numero": "2627",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "HADDAD",
+   "prenom": "Hasnnae",
+   "numero": "2629",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "INDRECAN",
+   "prenom": "Camelia",
+   "numero": "3905",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "LEPLEGE",
+   "prenom": "Alain",
+   "numero": "3876",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "PENESCU",
+   "prenom": "Elena",
+   "numero": "3900",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "SARAOUI",
+   "prenom": "Abdelhakim",
+   "numero": "3897",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "DEBEAUNE",
+   "prenom": "Ghislaine",
+   "numero": "2635",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Médecins chef de service",
+   "nom": "ZERKINE",
+   "prenom": "Yacine",
+   "numero": "2619",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "TIM",
+   "nom": "POUSSET",
+   "prenom": "Annie",
+   "numero": "2659",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "TIM",
+   "nom": "BOURABHA",
+   "prenom": "Laârem",
+   "numero": "3871",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Chargée des pré-admissions et secrétaire du Médecin Chef d'établissement",
+   "nom": "CORREIA",
+   "prenom": "Fatima",
+   "numero": "2657",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Secrétariat Médical",
+   "nom": "BELMAHI",
+   "prenom": "Hayette",
+   "numero": "2658",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Secrétariat Médical",
+   "nom": "BELEZA",
+   "prenom": "Sarah",
+   "numero": "2678",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Secrétariat Médical",
+   "nom": "JEAN-LOUIS",
+   "prenom": "Alexandra",
+   "numero": "2799",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Secrétariat Médical",
+   "nom": "DA SILVA MACEDO",
+   "prenom": "Andréa",
+   "numero": "3913",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL",
+   "role": "Fax Médical",
+   "nom": "",
+   "prenom": "",
+   "numero": "2614",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL - HDJ",
+   "role": "Secrétariat Médical",
+   "nom": "ADRIANO",
+   "prenom": "Ines",
+   "numero": "2655",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL - HDJ",
+   "role": "Secrétariat Médical",
+   "nom": "DIABY",
+   "prenom": "Kadidiatou",
+   "numero": "3915",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL - HDJ",
+   "role": "Aide - Soignante",
+   "nom": "FOUCHER",
+   "prenom": "Sabrina",
+   "numero": "2665/2941",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE MEDICAL - HDJ",
+   "role": "Infirmière",
+   "nom": "DEBARLEDUC",
+   "prenom": "Laurence",
+   "numero": "2679",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PHARMACIE",
+   "role": "Pharmacien gérant",
+   "nom": "NGUYEN",
+   "prenom": "Christiane",
+   "numero": "2649",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PHARMACIE",
+   "role": "Pharmacien",
+   "nom": "YAZJI",
+   "prenom": "Fadia",
+   "numero": "2649",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PHARMACIE",
+   "role": "Préparateurs Pharmacie",
+   "nom": "MERZAGUI",
+   "prenom": "Linda",
+   "numero": "2682/2982",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PHARMACIE",
+   "role": "Préparateurs Pharmacie",
+   "nom": "PEREZ",
+   "prenom": "Stéphane",
+   "numero": "2682/2982",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "Cadres de Santé Service Soins",
+   "nom": "DA SILVA MOREIRA",
+   "prenom": "Ana",
+   "numero": "2667",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "Cadres de Santé Service Soins",
+   "nom": "LAGARRIGUE",
+   "prenom": "Alexandra",
+   "numero": "2666",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "Cadres de Santé Service Soins",
+   "nom": "REMONDIN",
+   "prenom": "Florence",
+   "numero": "2686",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "1er étage (côté  Nautique)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2642",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "1er étage (côté Peupliers)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2674",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "2ème étage (côté  Nautique)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2643",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "2ème étage (côté Peupliers)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2675",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE SOINS",
+   "role": "3ème étage",
+   "nom": "",
+   "prenom": "",
+   "numero": "2644",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Cadre de Santé (Plateau technique et coordination 1er et 3ème secteurs peupliers)",
+   "nom": "ZANNI",
+   "prenom": "Ismède",
+   "numero": "2681",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Cadre de Santé (Service HDJ)",
+   "nom": "MAES",
+   "prenom": "Mélanie",
+   "numero": "2688",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Cadre de Santé (HAD-R et coordination 2ème et 3ème secteurs nautiques",
+   "nom": "DHOURY",
+   "prenom": "Marie-Bérengère",
+   "numero": "2683",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Cellule planification HDJ",
+   "nom": "BOUROUROU",
+   "prenom": "Narges",
+   "numero": "2684",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Cellule planification HDJ",
+   "nom": "LEDENT",
+   "prenom": "Karine",
+   "numero": "2664",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Bureau Kinésithérapeutes",
+   "nom": "",
+   "prenom": "",
+   "numero": "2613",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Bureau SAKAL Ayed",
+   "nom": "",
+   "prenom": "",
+   "numero": "2654",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Grande salle Ergothérapeutes",
+   "nom": "",
+   "prenom": "",
+   "numero": "2633",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Bureau Ergos",
+   "nom": "",
+   "prenom": "",
+   "numero": "2634",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "DECT Ergos",
+   "nom": "",
+   "prenom": "",
+   "numero": "3877",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Salle de soins RDC",
+   "nom": "",
+   "prenom": "",
+   "numero": "2653",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Gymnase",
+   "nom": "",
+   "prenom": "",
+   "numero": "2641",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Bureau piscine",
+   "nom": "",
+   "prenom": "",
+   "numero": "2606",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "BONIFAS",
+   "prenom": "Marine",
+   "numero": "3910",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "LOUSSOUARN",
+   "prenom": "Laure",
+   "numero": "3910",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "BONTE",
+   "prenom": "Sidonie",
+   "numero": "2651",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "BOULME",
+   "prenom": "Amandine",
+   "numero": "2621",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "LEMARQUIER",
+   "prenom": "Guillemette",
+   "numero": "3873",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "SERVICE DE REEDUCATION",
+   "role": "Orthophonistes",
+   "nom": "VIEL",
+   "prenom": "Joséphine",
+   "numero": "2647",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Responsable du pôle social et du secrétariat médical",
+   "nom": "MOREL",
+   "prenom": "Nathalie",
+   "numero": "2685",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Secrétaire Service Social",
+   "nom": "MEUNIER",
+   "prenom": "Sandrine",
+   "numero": "2795",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Secrétaire Service Social",
+   "nom": "Portable Service Social",
+   "prenom": "",
+   "numero": "07 63 17 13 20",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Assistantes Sociales (1er étage)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2676",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Assistantes Sociales (2ème étage)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2607",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Assistantes Sociales (3ème étage + HDJ)",
+   "nom": "",
+   "prenom": "",
+   "numero": "2604",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "COMETE",
+   "nom": "COUSIN",
+   "prenom": "Patricia",
+   "numero": "2611",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE MEDICO SOCIAL",
+   "role": "Animatrices Socio Culturel",
+   "nom": "BEN ABDA",
+   "prenom": "Yousra",
+   "numero": "2990",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PSYCHOLOGUES",
+   "role": "Neuropsychologues",
+   "nom": "SAVIC",
+   "prenom": "Helena",
+   "numero": "2645",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PSYCHOLOGUES",
+   "role": "Neuropsychologues",
+   "nom": "NANDJEE",
+   "prenom": "Almeena",
+   "numero": "3948",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PSYCHOLOGUES",
+   "role": "Neuropsychologues",
+   "nom": "AUNTUNES",
+   "prenom": "Doris",
+   "numero": "3950",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PSYCHOLOGUES",
+   "role": "Psychologues",
+   "nom": "BOUCHARENC",
+   "prenom": "Corinne",
+   "numero": "3914",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Service HAD",
+   "nom": "",
+   "prenom": "",
+   "numero": "3949",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Médecin",
+   "nom": "ALBERT",
+   "prenom": "Thierry",
+   "numero": "3901/3897",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Cadre",
+   "nom": "EGAL",
+   "prenom": "Véronique",
+   "numero": "3947",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Coordination",
+   "nom": "DHOURY",
+   "prenom": "Marie-Bérengère",
+   "numero": "2683",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Kinésithérapeutes",
+   "nom": "PARIS",
+   "prenom": "Damien",
+   "numero": "07 50 15 55 44",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Kinésithérapeutes",
+   "nom": "WITOWSKI",
+   "prenom": "Piotr",
+   "numero": "07 50 15 55 44",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Ergothérapeutes",
+   "nom": "DARGENT",
+   "prenom": "Laurie",
+   "numero": "07 50 15 55 39",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "Ergothérapeutes",
+   "nom": "GLADIN",
+   "prenom": "Margaux",
+   "numero": "07 63 17 13 04",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "EAPA et Orthophoniste",
+   "nom": "CHAABANI",
+   "prenom": "",
+   "numero": "07 50 15 55 38",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "HOSPITALISATION A DOMICILE (HAD)",
+   "role": "EAPA et Orthophoniste",
+   "nom": "BONTE",
+   "prenom": "Sidonie",
+   "numero": "07 50 15 55 38",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "EQUIPE MOBILE",
+   "role": "Médecin",
+   "nom": "ZERKINE",
+   "prenom": "Yacine",
+   "numero": "2619",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "EQUIPE MOBILE",
+   "role": "Coordinatrice - Ergothérapeutes",
+   "nom": "LE MAUX",
+   "prenom": "Isabelle",
+   "numero": "2680/07 71 43 10 86",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "EQUIPE MOBILE",
+   "role": "Assistante sociale",
+   "nom": "BORDELO",
+   "prenom": "Anaelle",
+   "numero": "3875",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "EQUIPE MOBILE",
+   "role": "Secrétaire médicale",
+   "nom": "MEUNIER",
+   "prenom": "Sandrine",
+   "numero": "2795",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Responsable de maintenance",
+   "nom": "BONVALET",
+   "prenom": "Alain",
+   "numero": "2630",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Ouvrier de maintenance",
+   "nom": "DIABY",
+   "prenom": "Moussa",
+   "numero": "3869",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Chef de Gérant de cuisine SOGERES",
+   "nom": "LESAGE",
+   "prenom": "Olivier",
+   "numero": "2617",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Cuisine",
+   "nom": "",
+   "prenom": "",
+   "numero": "2622",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Diététicienne SOGERES",
+   "nom": "ANTUNES",
+   "prenom": "Laura",
+   "numero": "2612",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Responsable Hôtelière BIOMEGA",
+   "nom": "LEGEOIS",
+   "prenom": "Nadège",
+   "numero": "3872",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "PÔLE ECONOMIQUE ET LOGISTIQUE",
+   "role": "Lingerie",
+   "nom": "FARASSI",
+   "prenom": "Mina",
+   "numero": "2620",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ESPACES DIVERS",
+   "role": "Salon de coiffure",
+   "nom": "",
+   "prenom": "",
+   "numero": "2656",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ESPACES DIVERS",
+   "role": "Bibliothèque",
+   "nom": "",
+   "prenom": "",
+   "numero": "2648",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ESPACES DIVERS",
+   "role": "CSE",
+   "nom": "",
+   "prenom": "",
+   "numero": "0148494272",
+   "FIELD6": null
+ },
+ {
+   "appartenance": "ESPACES DIVERS",
+   "role": "CSE",
+   "nom": "",
+   "prenom": "",
+   "numero": "0962342327",
+   "FIELD6": null
+ }
+]

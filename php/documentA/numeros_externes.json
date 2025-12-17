@@ -1,0 +1,482 @@
+[
+ {
+   "nom": "Andre Gregoire CCHD",
+   "adresse": "56 Boulevard de la boissière 93105 Montreuil Cedex",
+   "numero": "01 49 20 30 40"
+ },
+ {
+   "nom": "Adolphe de Rothschild (Fondation)",
+   "adresse": "25 Rue Marin 75019 Paris",
+   "numero": "01 48 03 65 65"
+ },
+ {
+   "nom": "Antoine becciere (Hôpital)",
+   "adresse": "157 Rue de porte de Triveau 92141 Clamari Cedex",
+   "numero": "01 45 37 44 44"
+ },
+ {
+   "nom": "Albert Chenevier (Hôpital)",
+   "adresse": "40 Rue Mesly 94000 Creteil",
+   "numero": "01 49 81 31 31"
+ },
+ {
+   "nom": "Aide à L'epilepsie (Association)",
+   "adresse": "26 Rue Genéral Sanai 94000 Creteil",
+   "numero": "01 45 17 05 70"
+ },
+ {
+   "nom": "Americain (Hôpital)",
+   "adresse": "63 Boulevard Victoir Hugo 92200 Neuilly sur seine",
+   "numero": "01 46 41 25 25"
+ },
+ {
+   "nom": "Ambroise Pare (Hôpital)",
+   "adresse": "9 Avenue Charles de gaulle 92100 Boulogne Billancourt",
+   "numero": "01 49 09 50 00"
+ },
+ {
+   "nom": "Alleray Laboustie (Clinique)",
+   "adresse": "64 Rue Labrouste 75015 Paris",
+   "numero": "01 44 19 50 00"
+ },
+ {
+   "nom": "Ambroise Pare (centre de SS)",
+   "adresse": "2 Avenue Jean Moulin 93140 Bondy",
+   "numero": "01 41 55 52 52"
+ },
+ {
+   "nom": "Adapi Cl de Saint Cloud",
+   "adresse": "26 Rue Docilly 92210 Saint Cloud",
+   "numero": "01 41 12 18 00"
+ },
+ {
+   "nom": "Athis (Hôpital privé)",
+   "adresse": "38 Avenue Jules Vallés 91200 Athis Mons",
+   "numero": "01 69 54 45 45"
+ },
+ {
+   "nom": "Arago (Clinique)",
+   "adresse": "95 Boulevard Arago 75014 Paris",
+   "numero": "01 45 35 31 14"
+ },
+ {
+   "nom": "Avicenne (Hôpital)",
+   "adresse": "125 Route de Stalingrad 93009 Bobigny",
+   "numero": "01 48 95 55 55"
+ },
+ {
+   "nom": "Beaujon (Hôpital)",
+   "adresse": "100 Boulevard du général Lecler 92110 Clichy",
+   "numero": "01 40 87 50 00"
+ },
+ {
+   "nom": "Bicêtre (Hôpital) ",
+   "adresse": "78 Rue du général Leclerc 94270 Kremlin-Bicêtre",
+   "numero": "01 45 21 21 21"
+ },
+ {
+   "nom": "Bichat (Hôpital) ",
+   "adresse": "46 Rue Henri Huchard 75018 Paris",
+   "numero": "01 40 25 80 80"
+ },
+ {
+   "nom": "Begin (Hôpital)",
+   "adresse": "69 Avenue de Paris 94163 Saint Mande Cedex",
+   "numero": "01 43 98 59 17"
+ },
+ {
+   "nom": "Bretonnean (Hôpital)",
+   "adresse": "23 Rue Joseph de Maivre 75018 Paris",
+   "numero": "01 53 11 18 00"
+ },
+ {
+   "nom": "Boca (Hôpital)",
+   "adresse": "54 Rue Pascal 75013 Paris ",
+   "numero": "01 44 08 30 00"
+ },
+ {
+   "nom": "Broussais HEGPCGH",
+   "adresse": "96 Rue Didot 75014 Paris",
+   "numero": "01 43 95 97 28"
+ },
+ {
+   "nom": "Bizet (Clinique)",
+   "adresse": "23 Rue georges Bizet 75116 Paris",
+   "numero": "01 40 69 34 34"
+ },
+ {
+   "nom": "Blonet (clinique)",
+   "adresse": "136 bis Rue Blonet 75015 Paris",
+   "numero": "01 40 45 37 37"
+ },
+ {
+   "nom": "Cochin (Hôpital)",
+   "adresse": "27 Rue du Fbg St Jacques 75014 Paris",
+   "numero": "01 58 41 41 41"
+ },
+ {
+   "nom": "Clinique des Lilas",
+   "adresse": "41 Avenue du Marechal Juin 93200 Les Lilas",
+   "numero": "01 43 62 22 22"
+ },
+ {
+   "nom": "Centre Cardiologique du Nord",
+   "adresse": "32 Rue Moulins Genéraux 75008 Paris",
+   "numero": "01 49 33 41 41"
+ },
+ {
+   "nom": "Centre Medical Europe",
+   "adresse": "44 Rue Amsterdam 75009 Paris",
+   "numero": "01 42 81 93 93"
+ },
+ {
+   "nom": "Croix Saint Simon",
+   "adresse": "125 Rue D'avron 75020 Paris",
+   "numero": "01 44 64 16 00"
+ },
+ {
+   "nom": "Clinique Du Sport",
+   "adresse": "36 bis Boulevard Saint Marcel 75005 Paris",
+   "numero": "01 40 79 40 00"
+ },
+ {
+   "nom": "Casanoua (Hôpital)",
+   "adresse": "11 Rue Casanoua 93200 Sait Denis",
+   "numero": "01 42 35 61 40"
+ },
+ {
+   "nom": "Corentin Celton (Hôpital)",
+   "adresse": "4 Paris Corentin Celton 92133 Issy les Moulineaux Cedex",
+   "numero": "01 58 00 40 32"
+ },
+ {
+   "nom": "C.M.C Paris U",
+   "adresse": "36 Boulevard Saint Marcel 75005 Paris",
+   "numero": "01 40 79 40 00"
+ },
+ {
+   "nom": "Clinique du Parc Morceru",
+   "adresse": "21 Rue De Chazelle 75017 Paris",
+   "numero": "01 48 88 26 44"
+ },
+ {
+   "nom": "Clinique Chantereine",
+   "adresse": "77 Rue Curie 77177 Brou sur Chantereine",
+   "numero": "01 64 72 74 00"
+ },
+ {
+   "nom": "Clinique Bioret",
+   "adresse": "138 bis Rue Bloret 75015 Paris",
+   "numero": "01 40 45 37 37"
+ },
+ {
+   "nom": "Clinuque du Genou",
+   "adresse": "13 Avenue dEglan 75116 Paris",
+   "numero": "01 47 27 47 00"
+ },
+ {
+   "nom": "Clinique Geoffroy Saint Milaire",
+   "adresse": "57 Rue Goeffroy Saint Milaine 75005 Paris",
+   "numero": "01 44 08 40 00"
+ },
+ {
+   "nom": "Clinique du Mont Louis",
+   "adresse": "8-10 Rue De La Folie Regnault 75011 Paris",
+   "numero": "01 43 56 54 71"
+ },
+ {
+   "nom": "Hôpital Delafontaine",
+   "adresse": "2 Rue du Dr Pierre Delafontaine 93205 Saint-Denis Cedex",
+   "numero": "01 42 35 61 40"
+ },
+ {
+   "nom": "Espace Médical Vauban",
+   "adresse": "91 Avenue de Ségur 75007 Paris",
+   "numero": "01 53 59 88 00"
+ },
+ {
+   "nom": "Estree (Clinique)",
+   "adresse": "35 Rue d'Amiens 93240 Stains",
+   "numero": "01 49 71 90 90"
+ },
+ {
+   "nom": "Fernand Widal (Hôpital)",
+   "adresse": "200 Rue du Faubourg Saint Denis 75010 Paris ",
+   "numero": "01 40 05 45 45"
+ },
+ {
+   "nom": "Foch",
+   "adresse": "40 Rue Worth 92151 Suresnes Cedex",
+   "numero": "01 46 25 20 00"
+ },
+ {
+   "nom": "Fondation Adolphe De Rothschild",
+   "adresse": "29 Rue Manin 75940 Paris Cedex 19",
+   "numero": "01 48 03 65 65 "
+ },
+ {
+   "nom": "Fondation Hospitalière Saint Marie",
+   "adresse": "7 Rue Jean Manin 93130 Noisy Le Sec",
+   "numero": "01 41 55 10 78"
+ },
+ {
+   "nom": "Francilienne Clinique",
+   "adresse": "16 Avenue De l'Hôtel de ville 77340 Pontault Combault",
+   "numero": "01 64 43 43 00"
+ },
+ {
+   "nom": "Georges Pompidou (Hôpital)",
+   "adresse": "40 Rue Leblanc 75015 Paris",
+   "numero": "01 56 09 20 00"
+ },
+ {
+   "nom": "Gouin (Hôpital)",
+   "adresse": "2 Rue Gaston Paymal 92110 Clichy",
+   "numero": "01 41 06 81 00"
+ },
+ {
+   "nom": "Gallieni (Clinique)",
+   "adresse": "18 Avenue du Maréchal-Galliéni 93150 Le Blanc Mesnil",
+   "numero": "01 48 19 81 00"
+ },
+ {
+   "nom": "Hôpital Privé de la Seine Saint Denis",
+   "adresse": "7 Avenue Henri Barbusse 93150 Le Blanc mesnil",
+   "numero": "01 86 86 34 44"
+ },
+ {
+   "nom": "Henri Mondor (Hôpital)",
+   "adresse": "51 Avenue du Maréchal de Lattre de Tassigny 94010 Créteil Cedex",
+   "numero": "01 49 81 21 11"
+ },
+ {
+   "nom": "Hôpital de L'Est Parisien",
+   "adresse": "30 Avenue du 14 Juillet 93600 Aulnay-sous-Bois",
+   "numero": "01 86 86 35 35"
+ },
+ {
+   "nom": "Hôpital de Creteil",
+   "adresse": "40 Avenue Verdun 94000 Créteil",
+   "numero": "01 45 17 50 00"
+ },
+ {
+   "nom": "Hôpital Dieu De Paris",
+   "adresse": "1 Place du Parvis Notre-Dame 75004 Paris",
+   "numero": "01 42 34 82 34"
+ },
+ {
+   "nom": "Jean Verdier (Hôpital)",
+   "adresse": "Avenue du 14 Juillet 93140 Bondy",
+   "numero": "01 48 02 66 66"
+ },
+ {
+   "nom": "Institut Curie",
+   "adresse": "8 Rue Louis-Thuillier 75005 Paris",
+   "numero": "01 44 32 40 00"
+ },
+ {
+   "nom": "Institut Montsouris",
+   "adresse": "42 Boulevard Jourdan 75014 Paris",
+   "numero": "01 56 61 62 63."
+ },
+ {
+   "nom": "Jouvenet (Clinique)",
+   "adresse": "16 Rue Jouvenet 75016 Paris",
+   "numero": "01 42 15 41 24"
+ },
+ {
+   "nom": "Landy (clinique)",
+   "adresse": "23 Rue Landy 93400 Saint Ouen",
+   "numero": "08 25 74 34 84 "
+ },
+ {
+   "nom": "Lariboisiere (Hôpital)",
+   "adresse": "2 Rue Ambroise Paré 75475 Paris",
+   "numero": "01 49 95 65 65"
+ },
+ {
+   "nom": "La Roseraie (Hôpital)",
+   "adresse": "120 Avenue de la République 93300 Aubervilliers",
+   "numero": "01 48 39 45 00"
+ },
+ {
+   "nom": "Leopold Bellan (Hopital)",
+   "adresse": "19 Rue Vercingétorix 75014 Paris",
+   "numero": "01 42 25 11 72"
+ },
+ {
+   "nom": "Labrouste (Hôpital)",
+   "adresse": "64 Rue Labrouste 75015 Paris",
+   "numero": "01 44 19 50 00"
+ },
+ {
+   "nom": "Maussins Mollet (Clinique)",
+   "adresse": "67 Rue De Romainville 75019 Paris",
+   "numero": "01 40 03 12 12"
+ },
+ {
+   "nom": "Marne La Vallé (Hôpital)",
+   "adresse": "17 Chemins Croix Biche 93160 Noisy Le Grand",
+   "numero": "01 49 14 80 00"
+ },
+ {
+   "nom": "Maison Blanche (Hôpital)",
+   "adresse": "6 Rue Pierre Bayle 75018 Paris",
+   "numero": "01 55 25 35 50"
+ },
+ {
+   "nom": "Montmarte (Clinique)",
+   "adresse": "197 rue Marcadet 75018 Paris",
+   "numero": "01 44 92 40 00"
+ },
+ {
+   "nom": "Necker (hôpital)",
+   "adresse": "149 Rue De Sèvres 75743 Paris",
+   "numero": "01 44 49 40 00"
+ },
+ {
+   "nom": "Nord Parisien (Hôpital privé)",
+   "adresse": "3 boulevard du Maréchal de Lattre de Tassigny 95200 Sarcelles",
+   "numero": "01 39 92 70 00"
+ },
+ {
+   "nom": "Orangerie (Clinique)",
+   "adresse": "131 Avenue Jean Jaurès 93300 Aubervillier",
+   "numero": "01 48 39 84 00"
+ },
+ {
+   "nom": "Pasteur (Clinique)",
+   "adresse": "22 Rue de la Petite Saussaie 94400 Vitry-sur-Seine",
+   "numero": "01 45 73 35 35"
+ },
+ {
+   "nom": "Pitié Salpêtrière (Hôpital)",
+   "adresse": "47-83 Boulevard de l'Hôpital 75013 Paris",
+   "numero": "01 42 16 00 00"
+ },
+ {
+   "nom": "Peupliers (Hôpital)",
+   "adresse": "8 Place Abbé Georges Hénocque 75013 Paris",
+   "numero": "01 44 16 52 00"
+ },
+ {
+   "nom": "Paul Brousse (hôpital)",
+   "adresse": "12 Avenue Paul Vaillant Couturier 94804 VilleJuif",
+   "numero": "01 45 59 30 00"
+ },
+ {
+   "nom": "Porte Verte (Clinique)",
+   "adresse": "6 Avenue du Maréchal Franchet d'Esperey 78000 Versailles",
+   "numero": "01 39 63 74 00"
+ },
+ {
+   "nom": "Polyclinique De La Forêt",
+   "adresse": "4 Rue Lagorsse 77300 Fontainebleau",
+   "numero": "01 64 69 77 78"
+ },
+ {
+   "nom": "Polyclinique De Lagny",
+   "adresse": "13 Rue Vacheresse 77400 Lagny Sur Marne",
+   "numero": "01 64 12 64 16"
+ },
+ {
+   "nom": "Quinze-Vingts (Hôpital)",
+   "adresse": "28 Rue de Charenton 75012 Paris",
+   "numero": "01 40 02 15 20"
+ },
+ {
+   "nom": "Raymond Poincaré (Hôpital)",
+   "adresse": "104 Boulevard Raymond Poincaré 92380 Garches",
+   "numero": "01 47 10 79 00"
+ },
+ {
+   "nom": "Robert Debré (Hôpital)",
+   "adresse": "48 Boulevard Sérurier 75019 Paris",
+   "numero": "01 40 03 20 00"
+ },
+ {
+   "nom": "Robert Ballanger (Hôpital) ",
+   "adresse": "Boulevard Robert Ballanger 93600 Aulnay sous Bois",
+   "numero": "01 49 36 70 31"
+ },
+ {
+   "nom": "René-Muret (Hôpital)",
+   "adresse": "52 Avenue du Docteur Schaffner 93270 Sevran",
+   "numero": "01 41 52 59 99"
+ },
+ {
+   "nom": "Rémuzat (Clinique)",
+   "adresse": "21 Rue de Rémusat 75015 Paris",
+   "numero": "01 44 14 11 67"
+ },
+ {
+   "nom": "Saint Jacques (Hôpital)",
+   "adresse": "37 Rue Volontaire 75015 Paris",
+   "numero": "01 53 58 40 80"
+ },
+ {
+   "nom": "Saint Antoine (Hôpital)",
+   "adresse": "184 Rue du Faubourg Saint-Antoine 75012 Paris",
+   "numero": "01 49 28 20 00"
+ },
+ {
+   "nom": "Saint Camille (Hôpital)",
+   "adresse": "179 Boulevard Pasteur 94600 Bry Sur Marne",
+   "numero": "01 49  83 10 10"
+ },
+ {
+   "nom": "Saint Louis (Hôpital)",
+   "adresse": "1 Avenue Claude Vellefaux 75010 Paris",
+   "numero": "01 42 49 49 49"
+ },
+ {
+   "nom": "Saint Vincent De Paul (Hôpital)",
+   "adresse": "74 Avenue Denfert-Rochereau 75014 Paris",
+   "numero": "01 40 48 81 11"
+ },
+ {
+   "nom": "Saint Michel (Hôpital)",
+   "adresse": "33 Rue Olivier De Seine 75015 Paris",
+   "numero": "01 40 45 63 63"
+ },
+ {
+   "nom": "Saint Jean (Hôpital)",
+   "adresse": "89 Avenue des Gresillons 92230 Genevillier",
+   "numero": "01 40 80 66 66"
+ },
+ {
+   "nom": "Saint Jean De Dieu (Clinique)",
+   "adresse": "19 Rue Guidinet 75007 Paris",
+   "numero": "01 40 61 11 39"
+ },
+ {
+   "nom": "Sainte-Marie (Etablissement Hôsp)",
+   "adresse": "28 Rue De L'Eglise 93420 Villepinte",
+   "numero": "01 49 36 68 00"
+ },
+ {
+   "nom": "Turin (Clinique)",
+   "adresse": "9 Rue Turin 75008 Paris",
+   "numero": "01 40 08 88 00"
+ },
+ {
+   "nom": "Tenon (Hôpital)",
+   "adresse": "4 Rue De la Chine 75020 Paris",
+   "numero": "01 56 01 70 00"
+ },
+ {
+   "nom": "Thiais (Hôpital Privé)",
+   "adresse": "112 Avenue du Général de Gaulle 94320 Thiais",
+   "numero": "01 45 60 28 28"
+ },
+ {
+   "nom": "Vert Galant (Hôpital)",
+   "adresse": "38 Rue de Flandre 93290 Tremblay-en-France",
+   "numero": "01 49 63 50 75"
+ },
+ {
+   "nom": "Vauban (clinique)",
+   "adresse": "135 Avenue Vauban 93190 Livry Gargan",
+   "numero": "01 45 09 73 00"
+ }
+]
